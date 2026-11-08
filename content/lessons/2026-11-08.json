@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-08",
+  "theme": "工作英语：申请休假并协商有边界的代班安排",
+  "title": "Requesting Time Off Without Overloading a Colleague",
+  "subtitle": "申请休假，不把负担悄悄转给同事｜虚构团队与请假制度示例，不代表任何公司的政策或当地法律",
+  "slug": "requesting-time-off-without-overloading-a-colleague",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频词汇与用法辨析",
+      "items": [
+        {
+          "term": "put in a request",
+          "part": "expression",
+          "meaning": "submit a request for consideration — 提出申请；put in a request for leave 比 announce my leave 更明确表示待审批。",
+          "example": "I have put in a request for two days off."
+        },
+        {
+          "term": "time off",
+          "part": "expression",
+          "meaning": "time away from work — 休假或不上班的时间；不可数，不能说 two time offs；不自动表示带薪。",
+          "example": "Could I take some time off next week?"
+        },
+        {
+          "term": "at short notice",
+          "part": "expression",
+          "meaning": "with little time to prepare — 临时、提前很短时间；英式 at short notice，美式常说 on short notice。",
+          "example": "I realise this is a lot to arrange at short notice."
+        },
+        {
+          "term": "cover for someone",
+          "part": "expression",
+          "meaning": "do someone’s work while they are away — 替某人代班或承担其工作；cover for me 在此不是替人隐瞒错误。",
+          "example": "Would you be able to cover for me on Thursday?"
+        },
+        {
+          "term": "take on",
+          "part": "expression",
+          "meaning": "accept additional work or responsibility — 接下工作或责任；不同于 take over（接替），可指在原工作之外增加任务。",
+          "example": "Please do not take on more than you can manage."
+        },
+        {
+          "term": "leave someone in the lurch",
+          "part": "expression",
+          "meaning": "leave someone without needed help at a difficult moment — 在别人需要帮助时撒手不管；较口语、带责备意味，自述担忧时可缓和语气。",
+          "example": "I do not want to leave you in the lurch."
+        },
+        {
+          "term": "subject to approval",
+          "part": "expression",
+          "meaning": "dependent on permission being given — 须经批准；正式办公表达，不等于已经批准，也不保证最终获批。",
+          "example": "The dates are still subject to approval."
+        },
+        {
+          "term": "in principle",
+          "part": "expression",
+          "meaning": "in general, without all details being settled — 原则上；支持总体方案但细节未定，不是最终确认。",
+          "example": "My manager agreed in principle, but we still need a cover plan."
+        },
+        {
+          "term": "work something out",
+          "part": "expression",
+          "meaning": "find a practical solution — 商量出、解决；代词放中间：work it out，不说 work out it。",
+          "example": "Let us work out who will handle urgent calls."
+        },
+        {
+          "term": "pick up",
+          "part": "expression",
+          "meaning": "take responsibility for a task or resume it — 接手或接着做；pick up urgent queries 是接手处理，不只是接电话。",
+          "example": "Sam can pick up urgent queries while I am away."
+        },
+        {
+          "term": "draw the line at",
+          "part": "expression",
+          "meaning": "set a limit on what is acceptable — 把底线划在某处；at 后接名词或动名词，表示拒绝该事项，不是保证做到该程度。",
+          "example": "I can help with calls, but I draw the line at working both shifts."
+        },
+        {
+          "term": "keep someone in the loop",
+          "part": "expression",
+          "meaning": "keep someone informed about relevant developments — 让某人持续知情；不是把所有信息都抄送给所有人，注意信息范围。",
+          "example": "Please keep me in the loop if the cover arrangements change."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Requesting Time Off Without Overloading a Colleague｜空白分词：105 / 105 / 113；共323词",
+      "paragraphs": [
+        "When Nora needed two days off to help a relative move, she put in a request rather than presenting her absence as a settled arrangement. She knew that asking at short notice would affect colleagues, but she did not offer personal details that were irrelevant to the decision. Instead, she explained which dates she needed and which tasks would fall due. Before asking Sam to cover for her, she checked what he was already working on. She wanted a workable plan, not a favour that would quietly turn into an unreasonable workload. 'I do not want to leave anyone in the lurch,' she told him.",
+        "Under the team's fictional leave policy, requests remained subject to approval until the manager had reviewed staffing. The manager supported Nora's request in principle, provided that suitable cover could be arranged. That was encouraging, but it was not permission to book anything nonrefundable. Nora and Sam worked out a limited handover: he would pick up urgent queries, while routine updates could wait. Sam was willing to help, although he drew the line at taking on both her calls and her reporting work. Rather than treating that limit as a lack of teamwork, Nora asked the manager which tasks could reasonably be postponed or reassigned elsewhere.",
+        "Only after the manager had confirmed the revised cover plan did Nora treat the leave as approved. She recorded who would handle urgent messages, where the relevant notes were stored, and which decisions should go to the manager. She also asked to be kept in the loop before her departure if the arrangements changed, without promising to monitor messages throughout her time off. Sam's agreement to help was not a promise of unlimited availability, just as the manager's initial support had not been final approval. By making those distinctions explicit, they protected both the team's workload and Nora's break. A considerate request leaves room for an honest answer, not merely a polite yes."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Only after + 从句 + 助动词 + 主语 + 动词原形（限制性状语前置倒装）",
+          "explanation": "Only after … 放句首，强调某条件满足之后才发生主句动作。倒装只发生在主句，不发生在 after 从句。正文用 had confirmed 表示确认先于认定获批；主句一般过去时借助 did，后面用 treat 原形。错误：Only after had the manager confirmed …；或 did Nora treated …。普通语序 Nora treated the leave as approved only after … 也正确，但前置更突出审批边界。Only 修饰主语时不倒装：Only the manager could approve it。",
+          "example": "Only after the manager had confirmed the revised cover plan did Nora treat the leave as approved."
+        },
+        {
+          "pattern": "Pragmatic precision｜支持、批准与个人边界",
+          "explanation": "In principle 是总体支持，subject to approval 表示仍待许可；两者都不能当成最终批准。Provided that 表示“条件是”，不是“因为”。Draw the line at 指明确不接受的事项；同事拒绝额外工作不等于拒绝合作。文中 keep me in the loop 限定在离岗前，不暗示休假期间随时在线。",
+          "example": "The manager supported Nora's request in principle, provided that suitable cover could be arranged."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段及第2段前两句，按“提出请求→说明时间与影响→了解同事负荷→区分支持和批准”复述；用 put in a request、cover for、in principle 各造一句。第2天：背第2段余下内容与第3段，按“协商有限代班→提出边界→调整任务→正式批准→书面交接”串联。遮住正文做一分钟角色扮演：申请人提出请求，同事明确边界，经理确认安排；最后用 Only after … did … 复述审批顺序。",
+          "example": "Only after we had agreed on cover did I confirm my plans."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did Nora check Sam’s workload before asking for cover? 2. Why was the manager’s initial support not enough to make a nonrefundable booking? 3. What did Sam agree to do, and where did he draw the line? 4. Does keeping Nora in the loop mean expecting her to work throughout her leave? Explain."
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) I have put ___ a request for leave. (b) Could you cover ___ me? (c) The dates are subject ___ approval. (d) She drew the line ___ working both shifts. Explain why agreed in principle is not interchangeable with approved. Rewrite work out it correctly."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite starting Only after: Nora treated the leave as approved only after the manager had confirmed the cover plan. Correct: Only after had we agreed on cover did I booked the tickets."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write a 40–60-word message requesting two days off. Suggest limited cover, acknowledge your colleague’s workload, and make clear that the dates need approval. Do not promise that you or your colleague will be available without limits."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. To avoid shifting an unreasonable workload onto him and to make a realistic request. 2. The request still depended on an acceptable staffing plan and final approval. 3. He agreed to handle urgent queries, but not both calls and reporting work. 4. No. She asked for updates before departure if arrangements changed, without promising to monitor messages throughout her leave. 中文要点：合理代班不等于无限接手；原则支持不等于正式批准。",
+        "词语：(a) in; (b) for; (c) to; (d) at. Agreed in principle means general support with details still unsettled; approved means permission has been given in this context. 正确：work it out。",
+        "改写：Only after the manager had confirmed the cover plan did Nora treat the leave as approved. 改错：Only after we had agreed on cover did I book the tickets. After 从句不倒装；did 后用动词原形。",
+        "实际表达参考（51词）：Could I take Thursday and Friday off? Sam may be able to cover urgent queries, but I do not want to add reporting duties to his existing workload. Could we postpone the routine update? I understand the dates remain subject to approval and will confirm my plans once cover is agreed."
+      ]
+    }
+  ]
+}
