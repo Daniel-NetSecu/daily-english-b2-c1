@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-11",
+  "theme": "生活英语：与邻居协商安静时段并澄清提醒与同意的区别",
+  "title": "Agreeing on Quiet Hours Without Starting an Argument",
+  "subtitle": "不伤和气地协商安静时段｜虚构邻里情境；私人约定不代表当地噪声法规",
+  "slug": "agreeing-on-quiet-hours-without-starting-an-argument",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频词汇与用法辨析",
+      "items": [
+        {
+          "term": "bring something up",
+          "part": "expression",
+          "meaning": "mention a subject for discussion — 提起某事；bring it up 中代词放中间，比 confront someone 更中性。",
+          "example": "Could I bring up something about the noise?"
+        },
+        {
+          "term": "keep it down",
+          "part": "expression",
+          "meaning": "make less noise — 小声一点；单独命令 Keep it down! 可能生硬，加 could you 更礼貌。",
+          "example": "Could you keep it down after ten?"
+        },
+        {
+          "term": "carry through",
+          "part": "expression",
+          "meaning": "travel through a space or material, especially of sound — 声音穿过或传到另一处；本课不是 carry a plan through（把计划执行到底）。",
+          "example": "The bass carries through the bedroom wall."
+        },
+        {
+          "term": "give someone the benefit of the doubt",
+          "part": "expression",
+          "meaning": "interpret someone’s actions favourably when the facts are uncertain — 在事实不明时先作善意理解；不等于否认已经发生的影响。",
+          "example": "I gave him the benefit of the doubt; he might not have realised."
+        },
+        {
+          "term": "come across as",
+          "part": "expression",
+          "meaning": "seem to other people in a particular way — 给人某种印象；as 后接形容词或名词，不等于说话者本来的意图。",
+          "example": "I do not want to come across as unfriendly."
+        },
+        {
+          "term": "have people over",
+          "part": "expression",
+          "meaning": "invite people to your home — 邀请别人来家里；口语表达，不是去别人家。",
+          "example": "We are having a few people over on Saturday."
+        },
+        {
+          "term": "wind down",
+          "part": "expression",
+          "meaning": "gradually become quieter or bring an activity to an end — 逐渐放缓、结束；不是在某个时刻立即停止，需另确认结束时间。",
+          "example": "We will start winding down at half past nine."
+        },
+        {
+          "term": "meet someone halfway",
+          "part": "expression",
+          "meaning": "accept a reasonable compromise with someone — 各让一步；不必刚好各退一半，也不表示任何底线都必须让步。",
+          "example": "I can meet you halfway on weekend evenings."
+        },
+        {
+          "term": "a heads-up",
+          "part": "expression",
+          "meaning": "an informal warning or advance notice — 提前提醒；名词常写 heads-up，give someone a heads-up；提醒不等于获得同意。",
+          "example": "Please give me a heads-up before a larger gathering."
+        },
+        {
+          "term": "every now and then",
+          "part": "expression",
+          "meaning": "occasionally, rather than regularly — 偶尔；频率不精确，必要时进一步约定，不能自动理解为每周。",
+          "example": "I do not mind a late evening every now and then."
+        },
+        {
+          "term": "stick to",
+          "part": "expression",
+          "meaning": "follow an agreement, rule, or plan — 遵守；to 是介词，后接名词或动名词，不是动词不定式。",
+          "example": "Can we stick to the time we agreed?"
+        },
+        {
+          "term": "clear the air",
+          "part": "expression",
+          "meaning": "discuss a problem to reduce tension or misunderstanding — 把问题说开以消除隔阂；不表示问题已经彻底解决。",
+          "example": "I am glad we had a chance to clear the air."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Agreeing on Quiet Hours Without Starting an Argument｜空白分词：103 / 105 / 110；共318词",
+      "paragraphs": [
+        "After several evenings of loud music next door, Leah decided to bring it up when neither neighbour was in a hurry. She described what she could hear rather than guessing why it was happening. 'The bass carries through the bedroom wall, and I have been struggling to sleep,' she explained. Giving Amir the benefit of the doubt did not mean pretending the noise was harmless; it meant leaving room for the possibility that he had not realised how far it travelled. She wanted to come across as reasonable without making her request sound optional. Could he keep it down after ten on weeknights?",
+        "Amir explained that he sometimes had people over after work and had assumed the shared wall blocked most of the sound. He offered to start winding down at ten, but Leah checked what that would mean in practice. Starting to finish was not the same as turning the music down by an agreed time. 'Would you mind keeping the music low from ten, even if your friends stay later?' she asked. She could meet him halfway on occasional weekend gatherings, provided they discussed the timing beforehand. A heads-up would help her plan, but it would not, by itself, amount to agreement to a noisy night.",
+        "They agreed to try the arrangement for two weeks and check in the following Sunday. Leah did not mind a later evening every now and then, but she avoided saying 'anytime', which could suggest more flexibility than she intended. Amir said he would move the speaker away from the shared wall and stick to the agreed time. Had Leah simply said that the noise was annoying, he might have apologised without understanding what needed to change. Clearing the air required more than a friendly ending: it required a specific request and a shared understanding of the response. Their agreement was a neighbourly arrangement, not a statement of local noise regulations."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Had + 主语 + 过去分词, 主语 + might/could/would have + 过去分词",
+          "explanation": "省略 if 的第三条件句倒装，用于过去反事实推理。Had Leah simply said … = If Leah had simply said …。这里假设她过去只说“很烦”，实际她提出了具体请求。Might have 表示可能后果，不保证一定如此；would have 的判断更确定。只把 had 提到主语前，不在条件从句用 would，也不借助 did。错误：Had Leah simply say …；Had Leah would have said …。",
+          "example": "Had Leah simply said that the noise was annoying, he might have apologised without understanding what needed to change."
+        },
+        {
+          "pattern": "Pragmatic precision｜礼貌请求不等于可有可无",
+          "explanation": "Would you mind + 动名词是礼貌请求；不能写 Would you mind to keep …。回答 No, not at all 通常表示“不介意，可以”，不是拒绝。Wind down at ten 只承诺十点开始收尾，keep the music low from ten 才明确十点起降低音量。A heads-up 是告知，不是征得同意；every now and then 不是无限开放的许可。",
+          "example": "Would you mind keeping the music low from ten, even if your friends stay later?"
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段和第2段前两句，按“可观察事实→实际影响→善意理解→具体请求→听取解释”复述；用 bring up、carry through、come across as 各造一句。第2天：背第2段余下部分和第3段，按“澄清收尾时间→有限让步→提醒不等于同意→试行并复盘”串联；做一分钟邻里角色扮演，明确时间、音量与复盘日期，最后用 Had … might have … 解释含糊抱怨可能产生的后果。",
+          "example": "Had I only asked you to wind down, you might have understood a different finishing time."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. How did Leah distinguish an observable fact from an assumption about Amir? 2. Why was winding down at ten not enough? 3. Did a heads-up automatically make a noisy gathering acceptable? 4. What concrete actions and review arrangements did they agree on?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Could I bring it ___? (b) The bass carries ___ the wall. (c) Please give me a ___. (d) Can we stick ___ the agreed time? Explain the difference between have people over and visit friends. What does No, not at all usually mean in reply to Would you mind keeping it down?"
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite without if: If Leah had only complained, Amir might have missed the point. Correct: Had she simply say the noise was annoying, he might apologised. Make this request more polite using mind: Keep the music low after ten."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write a 40–60-word message to a neighbour. Describe the noise and its impact without assuming bad intentions; request a specific change, offer limited flexibility, and suggest a review. Do not claim that your preference is a legal rule."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. She described hearing bass through the wall and losing sleep, without assuming Amir was deliberately inconsiderate. 2. It meant starting to finish, not necessarily lowering the volume by ten. 3. No. Advance notice was not agreement. 4. Low music from ten on weeknights, occasional weekend flexibility by prior agreement, moving the speaker, and a two-week trial with a check-in the following Sunday. 中文要点：观察不等于动机判断；告知不等于同意；两周试行期间也可先复盘。",
+        "词语：(a) up; (b) through; (c) heads-up; (d) to. Have people over means host people at your home; visit friends means go to see them. No, not at all usually means “I do not mind; I am happy to do that.” 中文：mind 问的是“介不介意”，否定回答通常是在接受请求。",
+        "改写：Had Leah only complained, Amir might have missed the point. 改错：Had she simply said the noise was annoying, he might have apologised. 礼貌请求：Would you mind keeping the music low after ten? 注意 said、might have apologised 和 mind keeping。",
+        "实际表达参考（52词）：Hi Amir, the music has been carrying through our bedroom wall, and I am finding it hard to sleep. Would you mind keeping it low after ten on weeknights? I can be flexible about occasional weekend gatherings if we agree beforehand. Could we try this for two weeks and then check in?"
+      ]
+    }
+  ]
+}
