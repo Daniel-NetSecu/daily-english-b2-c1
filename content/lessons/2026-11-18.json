@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-18",
+  "theme": "生活英语：公平分摊餐费并问清服务费",
+  "title": "Splitting a Restaurant Bill Without Making Assumptions",
+  "subtitle": "公平分摊餐费，问清服务费｜虚构餐厅情境；收费惯例因商家与地区而异",
+  "slug": "splitting-a-restaurant-bill-without-making-assumptions",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "split the bill",
+          "part": "expression",
+          "meaning": "divide the cost of a shared meal — 分摊餐费；split evenly 才明确均分，split the bill 本身不限定分法。",
+          "example": "Shall we split the bill according to what we ordered?"
+        },
+        {
+          "term": "cover your own share",
+          "part": "expression",
+          "meaning": "pay the portion that is your responsibility — 支付自己那一份；cover 在这里是支付，不是掩盖。",
+          "example": "I will cover my own share of the starters."
+        },
+        {
+          "term": "make a fuss",
+          "part": "expression",
+          "meaning": "complain or show concern in a conspicuous way — 大惊小怪或小题大做；带评价色彩，别用来贬低合理诉求。",
+          "example": "I do not want to make a fuss, but this total looks wrong."
+        },
+        {
+          "term": "be taken as",
+          "part": "expression",
+          "meaning": "be interpreted as having a particular meaning — 被理解为；be taken as agreement 不等于真正同意，强调他人的解读。",
+          "example": "Please do not let my silence be taken as agreement."
+        },
+        {
+          "term": "lose face",
+          "part": "expression",
+          "meaning": "feel publicly embarrassed or lose others’ respect — 丢面子；常用 without losing face，强调社交影响，不是身体表情。",
+          "example": "We found a solution that let everyone change their mind without losing face."
+        },
+        {
+          "term": "an itemised bill",
+          "part": "expression",
+          "meaning": "a bill listing individual items and their prices — 明细账单；英式 itemised，美式 itemized；与只有总价的账单相对。",
+          "example": "Could we have an itemised bill, please?"
+        },
+        {
+          "term": "add up",
+          "part": "expression",
+          "meaning": "make sense or produce the expected total — 合乎情理或总数对得上；It does not add up 可指算术，也可指解释不合理。",
+          "example": "The individual prices do not add up to the total shown."
+        },
+        {
+          "term": "talk someone through something",
+          "part": "expression",
+          "meaning": "explain something step by step — 逐项向某人解释；不是 talk someone into something（说服某人做某事）。",
+          "example": "Could you talk us through the service charge?"
+        },
+        {
+          "term": "take something off the bill",
+          "part": "expression",
+          "meaning": "remove a charge from the amount owed — 从账单中扣除；代词放中间：take it off the bill。",
+          "example": "The server took the extra dessert off the bill."
+        },
+        {
+          "term": "in proportion to",
+          "part": "expression",
+          "meaning": "according to the relative size or amount of something — 按比例；不同于均分，需要明确按什么金额或数量计算。",
+          "example": "We divided the charge in proportion to our food costs."
+        },
+        {
+          "term": "round up",
+          "part": "expression",
+          "meaning": "increase an amount to a convenient higher number — 向上凑整；round down 是向下，最好说明目标金额，不能擅自替别人决定。",
+          "example": "I rounded my transfer up from 19.80 to 20."
+        },
+        {
+          "term": "pick up the difference",
+          "part": "expression",
+          "meaning": "pay the remaining amount needed to reach a total — 补足差额；pick up the bill 常指买整单，这里只承担不足部分。",
+          "example": "If we all round down, someone has to pick up the difference."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Splitting a Restaurant Bill Without Making Assumptions｜空白分词：103 / 106 / 111；共320词",
+      "paragraphs": [
+        "When the bill arrived after dinner, Nina noticed that splitting it evenly would mean paying for wine she had not drunk. She did not want to make a fuss, but neither did she want her silence to be taken as agreement. 'Would you mind if we each covered our own food and shared the cost of the starters?' she asked. Her friends had assumed an equal split would keep things simple, not that everyone had ordered the same amount. By naming a workable alternative rather than accusing anyone of being unfair, Nina made it easier for the group to reconsider without losing face.",
+        "Before anyone paid, Omar asked for an itemised bill because the total did not seem to add up. There was an extra dessert, along with a service charge whose status was unclear. 'Could you talk us through this charge, and check whether the dessert belongs to our table?' he asked the server. It was the unexplained amount, not the quality of the service, that he was questioning. The server checked the order and took the dessert off the bill. She also explained that, at this restaurant, the service charge was optional. That answer described the restaurant's practice; it did not establish a rule for every restaurant.",
+        "With the corrected bill in front of them, the friends agreed to leave the service charge in place and divide it in proportion to their individual totals. Nina checked whether it was already included before anyone added a tip. Omar offered to put the whole amount on his card, provided everyone transferred their share that evening. 'I can cover the payment now, but I am not offering to treat everyone,' he joked. They rounded their transfers up slightly by agreement, rather than expecting Omar to pick up the difference. What made the arrangement fair was not an identical payment from each person, but a clear agreement about what each payment covered."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Cleft sentences｜分裂句：It was X that … / What … was X",
+          "explanation": "It was + 焦点 + that + 其余信息，用于纠正听者可能的误解；正文把焦点放在 unexplained amount，而非服务质量。What + 从句作主语，后接 be + 焦点，把已知问题与真正答案分开。正文 was not A, but B 对比“每人相同金额”与“明确约定”。错误：What made it fair it was …（多了 it）；It was the amount what he questioned（此处用 that，不用 what）。",
+          "example": "It was the unexplained amount, not the quality of the service, that he was questioning. / What made the arrangement fair was not an identical payment from each person, but a clear agreement about what each payment covered."
+        },
+        {
+          "pattern": "Pragmatic precision｜代付不等于请客；均分不等于公平",
+          "explanation": "I can cover the payment now 表示现在先付，是否需还款应说明；I will treat everyone 明确请客。Would you mind if we each covered … 用过去式拉开语气距离，谈的是现在的提议，不是过去。可用 Not at all; that works for me 表示同意。Service charge 不必然等于自愿小费；先问是否必付、是否已计入，不从一个餐厅推断所有地方。",
+          "example": "I can cover the payment now, but I am not offering to treat everyone."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与前6个表达，按“发现差异→不默认同意→提出可执行分法→给人留面子”复述；各说一遍均分、按点单分摊的提议。第2天：背第2、3段与后6个表达，按“要明细→核查错项与服务费→明确分摊基准→约定代付归还”串联；做一分钟结账角色扮演，再用两种分裂句解释你质疑的是什么、怎样才公平。",
+          "example": "What I need is a breakdown of the charge, not an apology for the service."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did Nina suggest an alternative to an equal split? 2. Why was Omar’s question not a complaint about service quality? 3. Does the server’s explanation prove that all service charges are optional? 4. What conditions accompanied Omar’s offer, and how was the service charge divided?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Could you talk us ___ this charge? (b) Please take the dessert ___ the bill. (c) We split the charge in proportion ___ our totals. (d) Does the total add ___? Explain the difference between covering the payment now and treating everyone."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Emphasise the object using It was … that: Omar was questioning the unexplained amount, not the service quality. Rewrite with What: A clear agreement made the arrangement fair. Correct: What I need it is an itemised bill."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words to friends after a meal. Propose a fair split, suggest checking an unexplained charge, and offer to pay first on a clear repayment condition. Avoid assuming that a service charge is optional."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. An equal split would make Nina pay for wine she had not drunk. 2. He was checking an unexplained amount and an extra dessert, not criticising the service. 3. No; it described that restaurant’s practice only. 4. Everyone had to transfer their share that evening; the service charge was divided in proportion to individual totals. 中文：均分可能补贴他人的消费；核账不是批评服务；单店惯例不是通则；代付须约定还款时间与分摊方法。",
+        "词语：(a) through; (b) off; (c) to; (d) up. Covering the payment now can mean paying temporarily and being repaid; treating everyone means paying as a gift. 中文：先代付可能需要还款；请客不要求对方偿还。",
+        "改写：It was the unexplained amount, not the service quality, that Omar was questioning. / What made the arrangement fair was a clear agreement. / What I need is an itemised bill. 中文：It-cleft 突出被质疑的对象；What-cleft 突出公平的真正原因；最后一句删除多余的 it。",
+        "实际表达参考：Shall we each pay for our own food and split the starters equally? Before paying, could we check what this extra charge covers and whether it is optional? I can put the total on my card, provided everyone transfers their share tonight. Let us agree how to divide any service charge first."
+      ]
+    }
+  ]
+}
