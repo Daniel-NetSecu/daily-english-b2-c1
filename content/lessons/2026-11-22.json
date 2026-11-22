@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-22",
+  "theme": "工作英语：余料退库分类与数量核对",
+  "title": "Returning Spare Materials Without Guessing the Count",
+  "subtitle": "余料退库：分清估算、实数与可用状态｜虚构工程情境；审批与退库流程仅作语言示例",
+  "slug": "returning-spare-materials-without-guessing-the-count",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "go back to stores",
+          "part": "expression",
+          "meaning": "be returned to the workplace department that holds supplies — 退回物料库；stores 在此指库房，不是零售商店；并不自动表示已正式入账。",
+          "example": "These unopened packs can go back to stores."
+        },
+        {
+          "term": "a rough count",
+          "part": "expression",
+          "meaning": "an approximate count that has not been fully checked — 粗略清点；rough 表示估算，不是最终确认数量；可与 a verified count 对比。",
+          "example": "We have a rough count of forty, pending a proper check."
+        },
+        {
+          "term": "sort out",
+          "part": "expression",
+          "meaning": "organise or resolve something that is mixed up or unclear — 整理或解决；sort out the parts 是整理零件，sort out the problem 是解决问题；代词放中间：sort them out。",
+          "example": "Let us sort out the loose parts before counting them."
+        },
+        {
+          "term": "set aside",
+          "part": "expression",
+          "meaning": "keep something separate for a particular purpose — 单独放置、留出；不必然表示报废，需说明隔离原因。",
+          "example": "Set these connectors aside for inspection."
+        },
+        {
+          "term": "account for",
+          "part": "expression",
+          "meaning": "explain where something is or how it has been used — 交代去向或用途；account for all the parts 是逐一对账，不是承担全部责任。",
+          "example": "Can we account for every connector issued to the team?"
+        },
+        {
+          "term": "one by one",
+          "part": "expression",
+          "meaning": "separately and in sequence — 逐一；强调逐个处理，不等于逐步解释的 step by step。",
+          "example": "We checked the connectors one by one."
+        },
+        {
+          "term": "the numbers tally",
+          "part": "expression",
+          "meaning": "the figures agree with each other — 数字相符；tally with the record 表示与记录吻合；数量吻合不证明质量合格。",
+          "example": "The numbers tally, but two items still need inspection."
+        },
+        {
+          "term": "write off",
+          "part": "expression",
+          "meaning": "formally treat something as unusable or as a loss — 报废或核销；比 set aside 更正式，不能把暂时隔离说成已批准报废。",
+          "example": "Do not write off the damaged items without approval."
+        },
+        {
+          "term": "a clear breakdown",
+          "part": "expression",
+          "meaning": "a detailed division of a total into meaningful parts — 清晰的分类明细；此处不是机器故障或情绪崩溃的 breakdown。",
+          "example": "Please provide a clear breakdown of usable and damaged stock."
+        },
+        {
+          "term": "book something back into stock",
+          "part": "expression",
+          "meaning": "record returned items as available inventory again — 办理退库入账；book 在这里是登记，不是预订；仅搬回库房还不够。",
+          "example": "The storekeeper booked the checked items back into stock."
+        },
+        {
+          "term": "on hold",
+          "part": "expression",
+          "meaning": "temporarily stopped or awaiting a decision — 暂缓、待处理；不等于取消，也不表示获准使用。",
+          "example": "These six items are on hold until their condition is assessed."
+        },
+        {
+          "term": "take someone’s word for it",
+          "part": "expression",
+          "meaning": "accept what someone says without further evidence — 仅凭某人的话相信；并非一定不信任对方，在交接中强调记录可核查。",
+          "example": "You do not have to take my word for it; the count is recorded here."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Returning Spare Materials Without Guessing the Count｜空白分词：107 / 109 / 113；共329词",
+      "paragraphs": [
+        "At the end of a cable installation, Leo was asked how many spare connectors could go back to stores. 'About forty,' he replied, looking at two partly opened boxes. The supervisor nearly entered that figure as a confirmed return, but Leo stopped her. 'That is a rough count, not a checked total. Let me sort out the loose pieces first.' Some connectors were still beside the workbench, and others had been set aside because their packaging was damaged. Calling everything unused would have been accurate; calling everything ready for reuse would not. The team needed to distinguish what remained from what could safely be returned to stock.",
+        "Priya checked the issue record while Leo counted the connectors one by one. The record showed that eighty had been supplied and thirty had been fitted, leaving fifty to account for. They found forty usable connectors, six damaged ones, and four still in a technician's tool bag. 'The numbers tally, but that does not mean all fifty belong on the same shelf,' Priya said. Rather than write off the damaged pieces herself, she labelled them and asked the authorised colleague to decide what should happen next. Even though the total now matched the record, the condition of each group still mattered. A balanced total was not a quality check.",
+        "Before handing anything over, Leo separated the usable stock from the items awaiting a decision and attached a clear breakdown. 'Please book forty-four connectors back into stock once you have checked them,' he told the storekeeper. 'The other six are on hold; they are not cleared for reuse.' Only after the storekeeper had checked the quantity and condition did Leo mark the return as complete. He also updated the supervisor, explaining why the original estimate had changed. Nobody had to take his word for it: the record showed what had been fitted, what had come back, and what remained unresolved. Closing the job meant leaving a traceable account, not merely an empty workbench."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Only after … did …｜句首限制状语引起的部分倒装",
+          "explanation": "结构：Only after + 主语 + had + 过去分词, did + 主语 + 动词原形。强调先完成核验，才确认退库完成。倒装发生在主句，不在 after 从句。错误：Only after had the storekeeper checked …；did Leo marked …。应为 after the storekeeper had checked … 和 did Leo mark …。普通语序 Leo marked … only after … 也正确，但重点不如句首形式突出。",
+          "example": "Only after the storekeeper had checked the quantity and condition did Leo mark the return as complete."
+        },
+        {
+          "pattern": "Pragmatic precision｜对得上数量，不等于可以再用",
+          "explanation": "a rough count 是暂估；the numbers tally 只说明数字吻合；cleared for reuse 才表示获准再次使用。原记录80件，安装30件，剩余50件：40件可用、6件待处理、工具包中4件随后加入待核验退库数量。40→44不是凭空增加，也不应把6件待处理物料算作可用库存。",
+          "example": "The other six are on hold; they are not cleared for reuse."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段及前6个表达，按“暂估→整理→分类→区分未用与可用”复述；练习把 About forty 改为带核验条件的完整汇报。第2天：背第2、3段及后6个表达，按“80−30=50→40+6+4→44待核验退库、6待处理→确认记录”复述；做一分钟库房交接，用 Only after … did … 说明完成条件，再不看原文还原数量与责任边界。",
+          "example": "Only after we had checked every item did we confirm the total."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why was “about forty” unsuitable as a confirmed return? 2. How were all fifty remaining connectors accounted for? 3. Why did a matching total not justify returning all fifty to usable stock? 4. What had to happen before Leo marked the return complete?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Set the damaged pieces ___. (b) We must account ___ every item. (c) These items are ___ hold. (d) Book the checked items back ___ stock. Explain the difference between setting an item aside and writing it off."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite with Only after at the beginning: Leo confirmed the return only after the storekeeper had checked the items. Correct: Only after had we counted the parts did we updated the record."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words to a storekeeper. State that forty-four connectors are awaiting a quantity and condition check, separate the six items on hold, and explain when the return can be marked complete. Do not present the six as approved for reuse."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. It was an estimate made before all loose pieces had been sorted and checked. 2. Forty usable connectors, six damaged ones, and four in a tool bag made fifty. 3. Quantity agreement did not establish usability; six were awaiting a decision. 4. The storekeeper had to check the quantity and condition. 中文：估算不是实数；数量有去向不等于状态合格；完成交接须先核验。",
+        "词语：(a) aside; (b) for; (c) on; (d) into. Setting something aside keeps it separate; writing it off formally treats it as unusable or a loss. 中文：隔离待查不等于批准报废。",
+        "改写：Only after the storekeeper had checked the items did Leo confirm the return. 改错：Only after we had counted the parts did we update the record. 注意从句正常语序 we had counted，主句 did we update；did 后用原形。",
+        "实际表达参考：Forty-four connectors are awaiting your quantity and condition check before being booked back into stock. The other six are labelled and on hold pending a decision; they are not cleared for reuse. Please confirm the checked quantity and condition so that we can mark the return as complete."
+      ]
+    }
+  ]
+}
