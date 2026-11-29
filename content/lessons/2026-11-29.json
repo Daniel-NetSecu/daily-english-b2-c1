@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-29",
+  "theme": "工作英语：明确会议行动负责人，不替缺席同事承诺",
+  "title": "Naming an Action Owner Without Volunteering an Absent Colleague",
+  "subtitle": "明确任务负责人，不替缺席同事作承诺｜虚构办公情境",
+  "slug": "naming-an-action-owner-without-volunteering-an-absent-colleague",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "take the lead",
+          "part": "expression",
+          "meaning": "accept the main coordinating role — 牵头；通常负责推动协调，不表示亲自完成全部工作。",
+          "example": "Who will take the lead on the customer update?"
+        },
+        {
+          "term": "put someone down for something",
+          "part": "expression",
+          "meaning": "record someone as responsible for or participating in something — 把某人登记为负责人或参与者；记入名单本身不证明对方同意。",
+          "example": "Please do not put Sam down for the report until he confirms."
+        },
+        {
+          "term": "speak for someone",
+          "part": "expression",
+          "meaning": "express someone else’s views or intentions on their behalf — 代表某人表态；I cannot speak for her 限定自己的发言权限。",
+          "example": "I can explain the task, but I cannot speak for Sam."
+        },
+        {
+          "term": "run something by someone",
+          "part": "expression",
+          "meaning": "ask someone to consider or comment on something — 把事情先与某人商量；偏口语，不等于已经正式获批。代词放中间：run it by her。",
+          "example": "Let me run the proposed deadline by Sam first."
+        },
+        {
+          "term": "take something on",
+          "part": "expression",
+          "meaning": "accept a task or responsibility — 接下任务；不同于 take over（接替已有负责人）。代词放中间：take it on。",
+          "example": "Can you take this on without delaying your current work?"
+        },
+        {
+          "term": "pick up the thread",
+          "part": "expression",
+          "meaning": "resume a discussion or activity after a break — 接上之前的思路或工作；不自动意味着接下全部任务。",
+          "example": "We can pick up the thread when Sam joins us."
+        },
+        {
+          "term": "fall through the cracks",
+          "part": "expression",
+          "meaning": "be overlooked because nobody handles it properly — 因交接或分工漏洞而被遗漏；强调流程问题，不只指某个人忘记。",
+          "example": "Name a coordinator so the request does not fall through the cracks."
+        },
+        {
+          "term": "a point of contact",
+          "part": "expression",
+          "meaning": "a person designated to receive questions or information — 对接人；负责接收与转达信息，不必然是交付负责人。",
+          "example": "I can be the point of contact while we confirm an owner."
+        },
+        {
+          "term": "keep someone in the loop",
+          "part": "expression",
+          "meaning": "keep someone informed about relevant developments — 让某人持续知情；不等于要求其批准，也不等于抄送所有细节。",
+          "example": "Please keep the chair in the loop if the plan changes."
+        },
+        {
+          "term": "pin down",
+          "part": "expression",
+          "meaning": "establish something precisely after uncertainty — 敲定、明确；可用于范围、时间、细节；pin someone down 有逼对方明确表态的意味。",
+          "example": "We need to pin down the scope before agreeing a date."
+        },
+        {
+          "term": "a firm commitment",
+          "part": "expression",
+          "meaning": "a definite promise to do something — 明确承诺；比大致意向或暂定安排更强，firm 不是公司。",
+          "example": "A suggested deadline is not a firm commitment."
+        },
+        {
+          "term": "close the loop",
+          "part": "expression",
+          "meaning": "complete a communication cycle by confirming the outcome — 把结果反馈给有关人员，使沟通闭环；不一定表示实际任务已完成。",
+          "example": "Once Sam replies, I will close the loop with the chair."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Naming an Action Owner Without Volunteering an Absent Colleague｜空白分词：108 / 106 / 108；共322词",
+      "paragraphs": [
+        "As Monday's planning meeting drew to a close, the chair asked who would take the lead on a customer update. 'Put Sam down for it; he knows the account,' someone suggested. Sam was visiting a site and had not joined the call. Elena knew that listing his name would make the action sheet look complete, but it would not establish whether he had time to do the work. 'I cannot speak for Sam,' she said. 'I can run it by him this afternoon, though.' Her offer was deliberately limited: she was agreeing to ask a question, not accepting the report or promising that Sam would take it on.",
+        "The chair worried that waiting would allow the task to fall through the cracks. Elena suggested separating immediate coordination from responsibility for the finished report. She would be the point of contact until Sam replied, and she would keep the chair in the loop. What the team needed was a clear next step, not a name entered for the sake of appearances. They recorded Elena's action as checking Sam's availability by three, with the report owner still unconfirmed. If he could not help, the chair would find another owner. This gave the uncertainty a deadline without disguising it as a decision that had already been made.",
+        "When Sam returned, Elena helped him pick up the thread and explained what the customer needed. Before making a firm commitment, he asked them to pin down the scope: was this a brief progress note or a full review? Once they agreed on a short note, he accepted the task and proposed Thursday noon. Elena then closed the loop with the chair, distinguishing Sam's delivery deadline from her earlier promise to contact him. The action sheet now showed an agreed owner, a defined output, and a confirmed date. It had looked less tidy while the answer was pending, but that temporary gap had prevented a much larger misunderstanding."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "What + clause + be + focused information｜what 引导的伪分裂句",
+          "explanation": "结构：What the team needed was + 名词短语。what 从句把已知问题作为话题，was 后突出真正需要的内容；正文用 not … 形成纠偏对比。这里 what 相当于 the thing that。错误：What did the team need was …（误用疑问语序）；What the team needed it was …（重复主语）。本例聚焦单数 a clear next step，使用 was。",
+          "example": "What the team needed was a clear next step, not a name entered for the sake of appearances."
+        },
+        {
+          "pattern": "Pragmatic precision｜对接、交付与反馈是三种不同承诺",
+          "explanation": "I can run it by him 只承诺去询问；be the point of contact 说明临时沟通角色；take the lead 表示牵头。Elena 的三点期限是确认可用时间，不是交报告；Sam 的周四中午才是交付时间。close the loop 是反馈确认结果，不表示报告已完成。虚构情境中的分工方式仅作语言练习，不代表任何公司的实际制度。",
+          "example": "I will check his availability by three; the report owner is still unconfirmed."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段及表达1–6，按“提议缺席者→识别权限边界→承诺询问而非代答”复述；把 Put Sam down for it 改成征询意愿与工作容量的问句。第2天：背第2、3段及表达7–12，按“临时对接→确认时限→明确范围→接受任务→反馈闭环”复述；用 What … was … 强调真正需要的信息，再用一分钟区分询问截止时间与交付截止时间。",
+          "example": "What we needed was confirmation of his availability, not an assumption about it."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why was knowing the account insufficient reason to put Sam down for the report? 2. What exactly did Elena promise to do by three? 3. What would happen if Sam could not help? 4. Why did Sam ask about the scope before accepting, and did closing the loop mean the report was finished?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Run the deadline ___ Sam. (b) Keep the chair ___ the loop. (c) The task might fall ___ the cracks. (d) We need to pin ___ the scope. Explain the difference between a point of contact and the person responsible for delivering the report."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite using What: The team needed a clear next step, not an assumed owner. Correct: What did Elena promise was a call, not a completed report."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words to a meeting chair. Do not volunteer an absent colleague. Offer to check availability by a specific time, distinguish that action from ownership of the report, and state what should happen if the colleague is unavailable."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. Knowing the account did not establish Sam’s availability or agreement. 2. She promised to check his availability by three, not deliver the report. 3. The chair would find another owner. 4. He needed to distinguish a short note from a full review before committing. No: closing the loop meant reporting the confirmed arrangement. 中文：能力不等于有空或已同意；明确下一步，不能冒充任务已经落实。",
+        "词语：(a) by; (b) in; (c) through; (d) down. A point of contact handles communication; the delivery owner is responsible for producing the agreed output. One person may hold both roles, but the roles are not automatically identical. 中文：对接人与交付负责人可以是同一人，但不能默认两者相同。",
+        "改写：What the team needed was a clear next step, not an assumed owner. 改错：What Elena promised was a call, not a completed report. what 从句使用陈述语序 Elena promised，而非 did Elena promise。",
+        "实际表达参考：I cannot speak for Sam, but I can check his availability by three this afternoon and keep you in the loop. Please leave the report owner unconfirmed until he replies. I am offering to coordinate the enquiry, not to deliver the report. If he is unavailable, we will need you to identify another owner."
+      ]
+    }
+  ]
+}
