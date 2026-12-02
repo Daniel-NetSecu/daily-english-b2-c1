@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-02",
+  "theme": "生活英语：问清健身会员冻结的费用、恢复日期与使用权限",
+  "title": "Freezing a Gym Membership Without Assuming Everything Stops",
+  "subtitle": "暂停会员，不把“冻结”误当成一切都停止｜虚构生活情境",
+  "slug": "freezing-a-gym-membership-without-assuming-everything-stops",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "put something on hold",
+          "part": "expression",
+          "meaning": "pause an activity or arrangement temporarily — 暂时搁置或暂停；不等于永久取消。代词放中间：put it on hold。",
+          "example": "Can I put my membership on hold while I am away?"
+        },
+        {
+          "term": "for the time being",
+          "part": "expression",
+          "meaning": "for now, but not necessarily permanently — 暂时、眼下；强调以后可能改变，不说明具体结束日期。",
+          "example": "I will stop attending classes for the time being."
+        },
+        {
+          "term": "pick up where you left off",
+          "part": "expression",
+          "meaning": "resume from the point at which you stopped — 从上次停下之处继续；用于活动或进度，不保证合同条件完全不变。",
+          "example": "I hope to pick up where I left off when I return."
+        },
+        {
+          "term": "be under the impression that",
+          "part": "expression",
+          "meaning": "believe something to be true, possibly mistakenly — 原以为、一直以为；温和说明自己的理解，不直接指责对方误导。",
+          "example": "I was under the impression that a freeze stopped all charges."
+        },
+        {
+          "term": "kick in",
+          "part": "expression",
+          "meaning": "begin to take effect — 开始生效；偏口语，常说费用、规则或药效开始起作用。",
+          "example": "When does the reduced fee kick in?"
+        },
+        {
+          "term": "on top of",
+          "part": "expression",
+          "meaning": "in addition to — 除……之外还加上；谈费用时强调额外负担，不是空间上的上方。",
+          "example": "Is there an administration fee on top of the holding fee?"
+        },
+        {
+          "term": "rule out",
+          "part": "expression",
+          "meaning": "exclude something as a possibility — 排除可能性；不能把 not ruled out 理解成已经确定。",
+          "example": "The receptionist ruled out any extra administration charge."
+        },
+        {
+          "term": "spell out",
+          "part": "expression",
+          "meaning": "explain clearly and in detail — 明确详细说明；此处不是逐个拼写字母。请求 spell it out 可能显得直接，可加 Could you。",
+          "example": "Could you spell out what happens when the freeze ends?"
+        },
+        {
+          "term": "roll over",
+          "part": "expression",
+          "meaning": "continue automatically into a further period — 自动延续到下一期；在其他语境也可指余额结转，必须问清具体对象。",
+          "example": "Does the freeze roll over, or does normal billing resume?"
+        },
+        {
+          "term": "give notice",
+          "part": "expression",
+          "meaning": "formally tell someone in advance that an arrangement will end or change — 提前正式通知；give notice 不等于通知当天立即终止，期限由具体约定决定。",
+          "example": "Would I still need to give notice if I later chose to cancel?"
+        },
+        {
+          "term": "get something in writing",
+          "part": "expression",
+          "meaning": "obtain a written record of an agreement or statement — 取得书面确认；有记录不代表所有未写明的条件也已获同意。",
+          "example": "I would like to get the restart date in writing."
+        },
+        {
+          "term": "go ahead with",
+          "part": "expression",
+          "meaning": "proceed with a plan or action — 继续办理、实施；go ahead with the freeze 可构成明确授权，不只是询问。",
+          "example": "Please go ahead with the freeze on the terms we discussed."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Freezing a Gym Membership Without Assuming Everything Stops｜空白分词：109 / 108 / 110；共327词",
+      "paragraphs": [
+        "With a long trip approaching, Leah asked her gym whether she could put her membership on hold for six weeks. She wanted to stop paying the full monthly fee for the time being, then pick up where she left off. 'I was under the impression that freezing meant no payments at all,' she told the receptionist, who explained that this plan carried a small holding fee. Leah did not argue about what the word ought to mean. Instead, she asked when the reduced fee would kick in and whether there was an administration charge on top of it. The name of the option mattered less than its actual effect.",
+        "The receptionist ruled out an extra administration charge but pointed out that the freeze would not begin until the next billing date. Leah then asked him to spell out what would happen afterwards. Would the freeze roll over unless she contacted them, or would full payments restart automatically? Under this gym's example arrangement, normal billing would resume on the agreed date, even if she had not returned. Only after he explained the restart date did Leah realise that a delayed flight would not extend the freeze. She also asked whether cancelling later would still require her to give notice; pausing the membership did not remove that separate requirement.",
+        "Before agreeing, Leah asked to get the terms in writing: the start date, the restart date, the holding fee, and the notice required for cancellation. The email confirmed those points but said nothing about access to classes during the freeze. Rather than assuming that a smaller payment bought limited access, she checked. The receptionist confirmed that she could not attend until normal membership resumed. With that distinction clear, she asked him to go ahead with the freeze. She saved the confirmation and set a reminder before payments restarted. What had sounded like a simple pause was now a specific arrangement, with consequences she understood rather than benefits she had imagined."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Only after + clause + auxiliary + subject + main verb｜only 前置触发主句倒装",
+          "explanation": "结构：Only after he explained … did Leah realise …。前置的 only after 强调“直到……之后才”，主句用 did + 主语 + 动词原形；after 从句仍用陈述语序。普通语序：Leah realised … only after he explained …。常见错误：Only after did he explain … Leah realised …；did Leah realised（应为 realise）。倒装强调认识发生的必要时间条件，不表示她已同意办理。",
+          "example": "Only after he explained the restart date did Leah realise that a delayed flight would not extend the freeze."
+        },
+        {
+          "pattern": "Pragmatic precision｜询问、理解与授权分开",
+          "explanation": "be under the impression that 用自己的理解开场，避免把误解直接归咎于对方。Does it roll over? 是询问自动延续，不是请求延长；Please go ahead with … 才明确授权。冻结不自动等于免收费、可入场或取消；所有费用与条款均为本课虚构情境，不代表任何健身房的真实政策或法律。",
+          "example": "Could you confirm the restart date before I decide whether to go ahead? "
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段和表达1–6，按“出行需求→原有理解→费用澄清→生效时间”复述；用 I was under the impression that … 把两句指责改成核对理解。第2天：背第2、3段和表达7–12，按“自动恢复→取消通知→书面确认→入场权限→明确授权”复述；用 Only after … did … 总结认识转折，再做一分钟会员与前台角色扮演，问清四项条款后才授权。",
+          "example": "Only after I checked the terms did I agree to go ahead with the freeze."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Which assumption about payments did Leah correct? 2. Why would a delayed flight not extend the freeze? 3. Did freezing remove the need to give notice of cancellation? 4. Why did Leah ask about class access after receiving the email?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Put my membership ___ hold. (b) A charge on top ___ the holding fee. (c) When does the reduced fee kick ___? (d) Please go ahead ___ the freeze. Explain why “Does the freeze roll over?” is not an instruction to extend it."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Begin with Only after: Leah agreed to the freeze only after she checked class access. Correct: Only after did he explain the fee Leah understood the arrangement."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words to a gym. Explain that you want a temporary freeze, not cancellation. Ask about fees, the automatic restart date and class access. Request written confirmation without yet authorising the change."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. She assumed freezing stopped all payments, but a holding fee applied. 2. Full billing restarted on the agreed date, not on her actual return. 3. No; cancellation still required separate notice. 4. The email did not cover access, and a reduced payment did not imply permission to attend. 中文：不能把日常词语的直觉含义当成完整条款；书面确认未涉及的事项仍需询问。",
+        "词语：(a) on; (b) of; (c) in; (d) with. “Does the freeze roll over?” asks how the existing arrangement works; it does not request or authorise an extension. 中文：询问规则与要求改变安排，是不同的言语行为。",
+        "改写：Only after she checked class access did Leah agree to the freeze. 改错：Only after he explained the fee did Leah understand the arrangement. after 从句不倒装；主句 did 后接动词原形 agree / understand。",
+        "实际表达参考：I would like to pause my membership temporarily rather than cancel it. Could you confirm any fees, when full payments would restart automatically, and whether I could attend classes during the freeze? Please send the details in writing before making any changes. I will confirm whether I want to proceed once I have reviewed them."
+      ]
+    }
+  ]
+}
