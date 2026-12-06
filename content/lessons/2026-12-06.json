@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-06",
+  "theme": "工作英语：更正邮件附件错误并明确有效版本与价格接受边界",
+  "title": "Correcting an Attachment Error Without Creating a Second Misunderstanding",
+  "subtitle": "更正附件错误，不制造第二个误会｜虚构办公情境",
+  "slug": "correcting-an-attachment-error-without-creating-a-second-misunderstanding",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "leave out",
+          "part": "expression",
+          "meaning": "fail to include something — 遗漏；也可表示有意省略，是否故意由语境决定。代词放中间：leave it out。",
+          "example": "The first estimate left out delivery charges."
+        },
+        {
+          "term": "resist the urge to",
+          "part": "expression",
+          "meaning": "stop yourself from doing something you strongly want to do — 忍住做某事的冲动；to 后接动词原形，不是 resist to do。",
+          "example": "Resist the urge to explain everything before stating the correction."
+        },
+        {
+          "term": "by mistake",
+          "part": "expression",
+          "meaning": "unintentionally, because of an error — 误操作、无意中；说明非故意，但不能代替承担责任。",
+          "example": "I sent the draft by mistake."
+        },
+        {
+          "term": "own up to",
+          "part": "expression",
+          "meaning": "admit that you did something wrong — 承认自己的错误；偏口语。to 是介词：own up to sending the wrong file。",
+          "example": "She owned up to the error immediately."
+        },
+        {
+          "term": "a mix-up",
+          "part": "expression",
+          "meaning": "a mistake caused by confusion between things or people — 混淆造成的差错；可数名词，常说 a mix-up with the files；避免借此淡化重大错误。",
+          "example": "There was a mix-up with the attachments."
+        },
+        {
+          "term": "check something against something",
+          "part": "expression",
+          "meaning": "compare something with a reference to verify it — 对照核验；against 表示比对依据，不是反对。",
+          "example": "Check the estimate against the approved figures."
+        },
+        {
+          "term": "in place of",
+          "part": "expression",
+          "meaning": "instead of; as a replacement for — 替代；明确替换关系，比 another version 更能说明旧版不再适用。",
+          "example": "Use version two in place of the earlier attachment."
+        },
+        {
+          "term": "flag that",
+          "part": "expression",
+          "meaning": "draw attention to the fact that — 提醒注意某一事实；常见于职场，较口语。flag an issue 接名词，flag that 接从句。",
+          "example": "I should flag that the revised total includes delivery."
+        },
+        {
+          "term": "hold off on",
+          "part": "expression",
+          "meaning": "delay doing something — 暂缓做某事；on 后接名词或动名词，不等于彻底取消。",
+          "example": "Please hold off on raising an order until you review the correction."
+        },
+        {
+          "term": "amount to",
+          "part": "expression",
+          "meaning": "be equivalent to or have the effect of — 等同于、构成；此处不是金额合计。to 后接名词或动名词。",
+          "example": "Receiving the estimate does not amount to accepting the price."
+        },
+        {
+          "term": "pass something on to someone",
+          "part": "expression",
+          "meaning": "give or send something you received to another person — 转交、转发；强调传播链。代词放中间：pass it on to purchasing。",
+          "example": "The customer had passed the estimate on to purchasing."
+        },
+        {
+          "term": "on record",
+          "part": "expression",
+          "meaning": "officially recorded or documented — 有记录、留档；不自动表示内容已获认可或具有某种法律效力。",
+          "example": "The correction is now on record in the email thread."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Correcting an Attachment Error Without Creating a Second Misunderstanding｜空白分词：108 / 112 / 110；共330词",
+      "paragraphs": [
+        "Minutes after sending a cost estimate to a customer, Maya realised she had attached an earlier draft. The figures in that file left out delivery charges, although her email described the estimate as complete. She resisted the urge to quietly replace the shared copy and hope nobody noticed. Instead, she replied to the original thread: 'I attached the wrong version by mistake. Please disregard the attachment in my previous email; I will send the corrected estimate shortly.' By owning up to the error before offering an explanation, she made the immediate instruction clear. A quick correction mattered more than a long account of how the mix-up had happened.",
+        "Before sending another file, Maya checked it against the approved figures and gave it a distinct name: Estimate_06Dec_v2. 'Please use this version in place of the attachment sent at nine,' she wrote. She also flagged that delivery charges were now included, rather than presenting the change as a formatting fix. Had she merely called the attachment 'updated', the customer might have assumed that the total was unchanged. The revised total was higher, but the scope of supply remained the same. Maya asked the customer to hold off on raising an order until they had reviewed the correction. Receipt of the email would not, by itself, amount to acceptance of the new price.",
+        "The customer replied that the original estimate had already been passed on to purchasing. Maya asked whether they could forward the correction to the same people and make clear which file it replaced. She did not assume that recalling an email would remove every saved copy. To avoid further confusion, she kept the corrected estimate in the same thread and asked for confirmation that purchasing had received it. Once that confirmation arrived, she still did not treat the price as agreed. The customer needed to review it first. The mistake was on record, the valid version was identifiable, and the next decision belonged to the customer, not to Maya's inbox."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Had + subject + past participle, subject + might/would/could have + past participle｜过去反事实条件倒装",
+          "explanation": "省略 if，将 had 放在主语前：Had she merely called … = If she had merely called …。设想过去未发生的条件及其可能结果。正文用 might have assumed，表示可能误解，不武断声称必然发生；would have 更强。常见错误：Had she called …, the customer might assumed …（应为 might have assumed）；Had she would call …（条件句不能这样叠加）。",
+          "example": "Had she merely called the attachment 'updated', the customer might have assumed that the total was unchanged."
+        },
+        {
+          "pattern": "Pragmatic precision｜纠正版本、确认收到、接受价格须分开",
+          "explanation": "先承认错误，再指明旧文件、有效文件和实质变化。disregard 是较正式的“不要采用”，并不保证旧副本消失；hold off on 是暂缓，不是撤销。确认收到不等于接受报价。本课仅为虚构商务沟通练习，不陈述合同法律效力。",
+          "example": "Please confirm receipt of the corrected estimate; we understand that the revised price still requires your review."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段和表达1–6，按“发现错误→承担责任→停用旧版→核验新版”复述；用三句话更正一次误发，不先堆解释。第2天：背第2、3段和表达7–12，按“明确替换→说明价格变化→暂缓下单→同步转发链→区分收悉与接受”复述；用 Had … might have … 总结险些产生的误解，再做一分钟客户邮件口述。",
+          "example": "Had I left out the version name, the customer might have used the wrong file."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why would quietly replacing the shared copy be insufficient? 2. What changed in the estimate, and what stayed the same? 3. Why did Maya ask about purchasing? 4. What did confirmation of receipt NOT establish?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Own up ___ sending the draft. (b) Check it ___ the approved figures. (c) Hold off ___ raising an order. (d) Receipt does not amount ___ acceptance. Explain why “updated” alone could mislead the customer."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite without if: If she had sent another unnamed file, the customer might have used the wrong version. Correct: Had she checked the figures, she might noticed the missing charge."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words correcting an attachment error. Identify the invalid and valid files, explain an added delivery charge, request a pause before ordering, and ask for receipt confirmation without treating it as price acceptance."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. Recipients might already have downloaded or forwarded the old attachment. 2. Delivery charges were added and the total increased; the scope of supply stayed the same. 3. Purchasing already had the wrong version and needed the correction too. 4. It did not establish acceptance of the revised price. 中文：修正源文件不等于修正所有收件人的理解；收悉不等于认可。",
+        "词语：(a) to; (b) against; (c) on; (d) to. “Updated” does not identify whether the change affects formatting, content or price. 中文：泛称“已更新”可能掩盖实质变化，应直接指出增加了运费、总价提高。",
+        "改写：Had she sent another unnamed file, the customer might have used the wrong version. 改错：Had she checked the figures, she might have noticed the missing charge. 条件部分用 had + 过去分词；结果部分用 might have + 过去分词。",
+        "实际表达参考：I attached Estimate_v1 by mistake. Please disregard it and use Estimate_v2 instead. The corrected total now includes delivery charges; the scope is unchanged. Please hold off on placing an order until you have reviewed it, and confirm receipt. We understand that receiving the correction does not mean you have accepted the revised price."
+      ]
+    }
+  ]
+}
