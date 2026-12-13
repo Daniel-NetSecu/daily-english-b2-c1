@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-13",
+  "theme": "工作英语：问清临时加班的批准、实际工时与补休安排",
+  "title": "Clarifying Extra Hours Before Agreeing to Stay",
+  "subtitle": "答应加班之前，问清工时与补休安排｜虚构职场情境，并非公司制度或法律说明",
+  "slug": "clarifying-extra-hours-before-agreeing-to-stay",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "stay late",
+          "part": "expression",
+          "meaning": "remain at work beyond the usual finishing time — 晚下班；只描述时间，不自动表示已获加班批准。",
+          "example": "Could you stay late to finish the checks?"
+        },
+        {
+          "term": "at short notice",
+          "part": "expression",
+          "meaning": "with little time to prepare — 临时通知、准备时间很短；美式也常说 on short notice。",
+          "example": "Thanks for considering this at short notice."
+        },
+        {
+          "term": "fit something in",
+          "part": "expression",
+          "meaning": "find time for something among other commitments — 在其他安排之间挤出时间；代词放中间：fit it in。",
+          "example": "I can fit in one final check before six."
+        },
+        {
+          "term": "be up against",
+          "part": "expression",
+          "meaning": "face a difficult limit or problem — 面临难题或限制；常搭配 a deadline，不表示与某人敌对。",
+          "example": "We are up against a tight deadline."
+        },
+        {
+          "term": "make up the time",
+          "part": "expression",
+          "meaning": "work extra time to compensate for time not worked — 补足未工作的时间；不等于用休息补偿加班，方向相反。",
+          "example": "I can make up the time I missed on Tuesday."
+        },
+        {
+          "term": "time off in lieu",
+          "part": "expression",
+          "meaning": "time away from work given instead of payment for extra hours — 补休，常见于英式职场；in lieu 表示替代，具体安排须核实，不能假设自动获得。",
+          "example": "Could you confirm whether time off in lieu is available?"
+        },
+        {
+          "term": "sign off on",
+          "part": "expression",
+          "meaning": "formally approve something — 正式批准；sign off on a request，不同于普通知悉或口头支持。",
+          "example": "Who needs to sign off on the extra hours?"
+        },
+        {
+          "term": "take it as read",
+          "part": "expression",
+          "meaning": "assume something is accepted or settled without further discussion — 视为已确定；常用于否定提醒，语气较郑重，勿理解为已经阅读。",
+          "example": "Please do not take it as read that Friday is approved."
+        },
+        {
+          "term": "come to",
+          "part": "expression",
+          "meaning": "amount to a particular total — 总计；这里用于时间或金额，另有恢复知觉等意思。",
+          "example": "The extra work came to ninety minutes."
+        },
+        {
+          "term": "keep track of",
+          "part": "expression",
+          "meaning": "maintain an accurate record or awareness of something — 持续记录或掌握；比事后大致回忆更强调连续跟踪。",
+          "example": "Please keep track of your actual finishing time."
+        },
+        {
+          "term": "subject to",
+          "part": "expression",
+          "meaning": "dependent on a condition or approval — 以……为条件；后接名词或动名词，不直接接完整句子。",
+          "example": "The arrangement is subject to approval."
+        },
+        {
+          "term": "get ahead of oneself",
+          "part": "expression",
+          "meaning": "act as though a later stage is settled before it really is — 操之过急、把尚未确定的后续当作已落实；不是单纯提前完成任务。",
+          "example": "Let us not get ahead of ourselves by booking the afternoon off."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Clarifying Extra Hours Before Agreeing to Stay｜空白分词：107 / 109 / 114；共330词",
+      "paragraphs": [
+        "At four on Thursday, Maya's manager asked whether she could stay late to finish a set of checks. The team was up against a deadline, and he apologised for asking at short notice. Maya could fit in another hour, but she wanted to understand the arrangement before agreeing. 'Would this be paid overtime, or would I receive time off in lieu?' she asked. Her manager said she could probably leave early on Friday. That sounded helpful, yet 'probably' mattered: it suggested a possibility rather than an approved arrangement. Maya thanked him and asked who needed to sign off on the extra hours and the proposed time off.",
+        "In this fictional workplace, the manager needed approval before confirming either option. Had Maya taken his suggestion as a firm promise, she might have rearranged Friday's plans on a false assumption. Instead, she explained that she could stay until six, subject to confirmation of how the additional time would be handled. She also asked whether 'make up the time' meant working extra hours later or receiving time away from work; those are opposite directions of adjustment. The manager acknowledged the ambiguity and checked the applicable process. Before her normal finishing time, he confirmed approval for one extra hour and said that any later finish would require a further agreement.",
+        "Maya kept track of the time she actually worked, which came to fifty minutes rather than the full hour available. The manager recorded that amount and confirmed an equivalent period of time off, with the date still to be agreed. 'Please do not take it as read that Friday afternoon is approved,' he added. Maya had not booked anything, so there was no awkward reversal to explain. They agreed to discuss a suitable date the next morning and put the final arrangement in writing. By not getting ahead of herself, Maya had remained flexible without confusing availability, approval and a confirmed booking. Clear language had prevented a small favour from becoming a disputed expectation."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Had + subject + past participle, subject + might/could/would have + past participle",
+          "explanation": "省略 if 的过去反事实条件句：Had Maya taken … = If Maya had taken …，表示她实际上没有把建议当成确定承诺。主句 might have 表示可能的后果，would have 更确定。常见错误：Had Maya took …（应为 taken）；Had Maya would have taken …（条件从句不加 would have）。较正式，适合复盘和书面说明。",
+          "example": "Had Maya taken his suggestion as a firm promise, she might have rearranged Friday's plans on a false assumption."
+        },
+        {
+          "pattern": "Pragmatic precision｜可用时间 ≠ 批准工时 ≠ 已确定休假日期",
+          "explanation": "probably 不是批准；subject to confirmation 保留条件。make up the time 是补足未工作时间，time off in lieu 是用休息替代额外工时的报酬。正文的批准流程和等时补休仅为虚构示例，不代表你公司的制度或任何地区法律。",
+          "example": "I can stay until six, subject to confirmation of how the extra time will be handled."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与表达1–6，按“临时请求→可提供的时间→询问补偿方式”复述；用两个例句区分 make up the time 与 time off in lieu。第2天：背第2、3段与表达7–12，按“核实批准→记录实际工时→确认补偿→另定休假日期”复述；用 Had …, might have … 说明一次避免的误会，再完成一分钟经理与员工角色对话。",
+          "example": "Had I assumed Friday was approved, I might have made plans I could not keep."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did “probably” matter? 2. What did the manager confirm before Maya’s normal finishing time? 3. Why were fifty minutes recorded rather than an hour? 4. Which part of the arrangement remained undecided at the end?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) asking at short ___; (b) sign ___ on extra hours; (c) subject ___ approval; (d) the work came ___ fifty minutes. Explain why “make up the time” and “time off in lieu” are not interchangeable."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite without if: If I had assumed the date was confirmed, I might have booked a trip. Correct: Had she took the suggestion as approval, she would have changed her plans."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words replying to a request to stay late. State your availability, ask about payment or time off and approval, promise to record actual hours, and avoid implying that a particular day off is already agreed."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. It marked a possibility, not an approved arrangement. 2. Approval for one extra hour; any later finish needed further agreement. 3. Fifty minutes were actually worked; an hour was only the approved limit. 4. The date of the time off. 中文：可工作上限不等于实际工时；补休额度确认不等于日期已获准。",
+        "词语：(a) notice; (b) off; (c) to; (d) to. “Make up the time” means working to compensate for time missed; “time off in lieu” means time away instead of payment for extra hours. 中文：前者补工作时间，后者获得休息时间，不能互换。",
+        "改写：Had I assumed the date was confirmed, I might have booked a trip. 改错：Had she taken the suggestion as approval, she would have changed her plans. 中文：Had 提前后，主语后仍用过去分词；不要用过去式 took。",
+        "I can stay until six if the arrangement is approved before my usual finishing time. Could you confirm whether the extra time will be paid or taken as time off, and who approves it? I will record the hours actually worked. If time off is agreed, we can discuss a suitable date separately."
+      ]
+    }
+  ]
+}
