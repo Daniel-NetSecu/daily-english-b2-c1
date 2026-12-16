@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-16",
+  "theme": "生活英语：友善催还借出物品并明确交还时间与配件",
+  "title": "Asking for a Borrowed Item Back Without Sounding Accusatory",
+  "subtitle": "友善催还借出物品，把时间与配件说清楚",
+  "slug": "asking-for-a-borrowed-item-back-without-sounding-accusatory",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "lend someone something",
+          "part": "expression",
+          "meaning": "give someone something temporarily, expecting it back — 把东西借给某人；lend 是借出，borrow 是借入。",
+          "example": "I lent Sam my drill last month."
+        },
+        {
+          "term": "have a use for",
+          "part": "expression",
+          "meaning": "need something for a particular purpose — 有用途、用得上；比单纯 want 更具体。",
+          "example": "I have a use for the drill this weekend."
+        },
+        {
+          "term": "get something back",
+          "part": "expression",
+          "meaning": "receive something again after lending or losing it — 取回；代词放中间：get it back，不说 get back it。",
+          "example": "Could I get it back by Friday?"
+        },
+        {
+          "term": "hang on to",
+          "part": "expression",
+          "meaning": "keep something for a little longer — 继续留着；口语，也写作 hang onto，不一定意味着占为己有。",
+          "example": "Could I hang on to it until Thursday?"
+        },
+        {
+          "term": "get round to",
+          "part": "expression",
+          "meaning": "finally find time to do something — 终于抽空做；后接名词或动名词，美式常说 get around to。",
+          "example": "I have not got round to putting up the shelf."
+        },
+        {
+          "term": "by the end of",
+          "part": "expression",
+          "meaning": "no later than the final part of a period — 最迟到某段时间结束；by 表截止，until 表持续到。",
+          "example": "I need it back by the end of Thursday."
+        },
+        {
+          "term": "drop something off",
+          "part": "expression",
+          "meaning": "deliver something and leave it somewhere — 顺路送下；不表示收件人一定在场，交接地点仍须说清。",
+          "example": "I can drop it off after work."
+        },
+        {
+          "term": "pick something up",
+          "part": "expression",
+          "meaning": "collect something from a place — 取走、领取；与 drop off 方向相反，代词用 pick it up。",
+          "example": "I can pick it up if that is easier."
+        },
+        {
+          "term": "put someone out",
+          "part": "expression",
+          "meaning": "cause someone inconvenience or extra trouble — 给某人添麻烦；此处不是赶人出去，也不同于 put off（推迟）。",
+          "example": "I do not want to put you out."
+        },
+        {
+          "term": "leave someone short",
+          "part": "expression",
+          "meaning": "leave someone without enough of something they need — 使某人不够用；可说 leave me short of tools，不只用于金钱。",
+          "example": "Keeping both batteries would leave me short."
+        },
+        {
+          "term": "slip someone’s mind",
+          "part": "expression",
+          "meaning": "be forgotten unintentionally — 一时忘记；常用于解释疏忽，不必自动推断为故意。",
+          "example": "The charger slipped my mind."
+        },
+        {
+          "term": "hold someone to something",
+          "part": "expression",
+          "meaning": "expect someone to keep a promise or agreement — 要求某人兑现；可开玩笑，也可显得强硬，取决于语气和关系。",
+          "example": "Thursday works; I will hold you to that."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Asking for a Borrowed Item Back Without Sounding Accusatory｜空白分词：105 / 108 / 112；共325词",
+      "paragraphs": [
+        "On Monday, Leah realised that she would have a use for the drill she had lent Sam several weeks earlier. She wanted to put up shelves on Saturday, but she had never specified a return date. Rather than opening with 'You still have my drill,' she sent a practical request: 'Could I get it back by the end of Thursday? I need to check the fittings before the weekend.' The deadline was earlier than the actual job, for a reason. By explaining that reason without apologising for wanting her own tool back, Leah made the request clear without suggesting that Sam had deliberately kept it.",
+        "Sam asked whether he could hang on to it until Friday because he had not got round to finishing a shelf. 'I would rather you brought it back on Thursday,' Leah replied, 'but I can pick it up if that is easier.' She was flexible about transport, not the deadline. Sam offered to drop it off after work and asked whether he could keep one battery. Leah explained that this would leave her short if the other battery failed. Although she did not want to put him out, agreeing just to sound friendly would have undermined the arrangement she actually needed. Sam agreed to return the complete kit.",
+        "On Thursday afternoon, Leah checked what time Sam expected to arrive, rather than sending a vague reminder to return the drill 'soon.' He suggested seven and joked that she could hold him to it. When he arrived, the charger was missing: it had slipped his mind because he had left it plugged in at home. Leah thanked him for bringing the drill and asked him to fetch the charger that evening. He did, and she checked the kit before putting it away. Neither treated a forgotten accessory as proof of bad intentions. The friendship remained easy because the practical details were explicit, not because Leah had pretended the deadline did not matter."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "would rather + a different subject + past simple",
+          "explanation": "主句与从句主语不同时，用过去式表达现在或将来的偏好，不表示事情已发生。正文 I would rather you brought it back on Thursday 表示希望对方周四归还。同主语则用原形：I would rather pick it up。常见错误：I would rather you to bring it …；不要把不同主语结构误写成带 to 的不定式。对已发生的事表示遗憾时用过去完成式：I would rather you had told me earlier。",
+          "example": "I would rather you brought it back on Thursday, but I can pick it up if that is easier."
+        },
+        {
+          "pattern": "Pragmatic precision｜方式可商量，截止时间不等于可商量",
+          "explanation": "I can pick it up 只调整运输方式，不自动放宽 Thursday 的截止要求。by Thursday 强调最迟归还时间；hang on to it until Thursday 强调继续保留到周四。正文用实际需要解释期限，不把晚还推断为恶意。would rather 虽较委婉，仍可表达坚定偏好；语气和后续解释决定听感。",
+          "example": "Thursday is important because I need to check the fittings; I am happy to collect the kit."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与表达1–6，按“借出物品→实际用途→明确期限→说明原因”复述；把 drill 换成 suitcase 或 camera，各说一次催还请求。第2天：背第2、3段与表达7–12，按“回应延期→协商交接→确认配件→处理遗漏”复述；用 would rather 的同主语与不同主语结构各造一句，再做一分钟朋友间的借还对话。",
+          "example": "I would rather collect it myself. I would rather you returned the charger with it."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did Leah ask for Thursday when the job was on Saturday? 2. What was she willing to change, and what was she not willing to change? 3. Why did she refuse to let Sam keep a battery? 4. What evidence suggests that the missing charger was an oversight rather than deliberate withholding?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) I lent Sam my drill; Sam ___ it from me. (b) I have not got round to ___ (finish) the shelf. (c) Please return it ___ Thursday, not later. (d) The charger slipped my ___. Explain the difference between drop it off and pick it up."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite using would rather: (a) I would prefer you to return it on Thursday. (b) I would prefer to collect it myself. Correct: I would rather you to bring the charger too."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write 40–60 words asking a friend to return your suitcase. Give a precise deadline and reason, offer a practical handover option, and mention an accessory. Avoid accusing the friend or accidentally making the deadline optional."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. She needed time to check the fittings. 2. She could change who transported the drill, but not the Thursday deadline. 3. She needed a backup in case the other battery failed. 4. Sam said he had forgotten it while it was plugged in, then fetched it that evening. 中文：解释与补救行为支持疏忽的判断，但不能把对他人动机的推断当作绝对证明。",
+        "词语：(a) borrowed; (b) finishing; (c) by; (d) mind. Drop it off means deliver it; pick it up means collect it. 中文：lend 是借出，borrow 是借入；get round to 中的 to 是介词，后接动名词；by 表最迟期限。",
+        "改写：(a) I would rather you returned it on Thursday. (b) I would rather collect it myself. 改错：I would rather you brought the charger too. 中文：不同主语用过去式表达现在或将来的偏好；同主语用动词原形，不加 to。",
+        "Could I get my suitcase back by six on Thursday? I am travelling on Friday morning and need to pack that evening. I can pick it up from your place after work, or you could drop it off before six. Please include the luggage strap so I can check everything together."
+      ]
+    }
+  ]
+}
