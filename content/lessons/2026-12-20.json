@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-20",
+  "theme": "工作英语：交班时区分临时解决办法与彻底修复",
+  "title": "Handing Over a Workaround Without Calling It a Fix",
+  "subtitle": "交班说清楚：能继续使用，不等于已经修好",
+  "slug": "handing-over-a-workaround-without-calling-it-a-fix",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "back up and running",
+          "part": "expression",
+          "meaning": "working again after a period of failure — 恢复运行；说明功能恢复，不保证根本原因已消除。",
+          "example": "The printer is back up and running, but the connection still needs checking."
+        },
+        {
+          "term": "act up",
+          "part": "expression",
+          "meaning": "behave badly or fail to work properly — 出毛病；非正式，常用于设备，也可描述孩子闹脾气。",
+          "example": "The printer has been acting up all morning."
+        },
+        {
+          "term": "work around a problem",
+          "part": "expression",
+          "meaning": "find a way to continue despite a problem — 绕开问题继续工作；不等于 solve the problem；名词 workaround 写成一个词。",
+          "example": "We can work around the problem by using another computer."
+        },
+        {
+          "term": "for the time being",
+          "part": "expression",
+          "meaning": "temporarily, until circumstances change — 暂时、眼下；不说明具体截止时间，重要安排应另定复查时间。",
+          "example": "Use the spare computer for the time being."
+        },
+        {
+          "term": "narrow something down to",
+          "part": "expression",
+          "meaning": "reduce the range of possibilities to a smaller set — 把范围缩小到；不表示已最终查明，代词用 narrow it down to。",
+          "example": "We have narrowed the fault down to one workstation."
+        },
+        {
+          "term": "rule something out",
+          "part": "expression",
+          "meaning": "decide that a possibility can be excluded — 排除某种可能；cannot rule out 表示尚不能排除，不等于已经证实。",
+          "example": "We cannot rule out a settings issue yet."
+        },
+        {
+          "term": "pass something on",
+          "part": "expression",
+          "meaning": "give information or an item to another person — 传达、转交；pass it on to Aisha；传递信息不自动转移全部责任。",
+          "example": "Please pass on the test results to the next shift."
+        },
+        {
+          "term": "crop up",
+          "part": "expression",
+          "meaning": "appear or happen unexpectedly — 突然出现；常用于问题，较口语，不是有计划地发生。",
+          "example": "Call support if the same error crops up again."
+        },
+        {
+          "term": "keep an eye on",
+          "part": "expression",
+          "meaning": "watch or check something over a period of time — 留意、照看；不必然表示持续盯着，也不等于负责修复。",
+          "example": "Could you keep an eye on the print queue?"
+        },
+        {
+          "term": "in the meantime",
+          "part": "expression",
+          "meaning": "during the period before something else happens — 在此期间；强调等待某事发生时做另一件事，不是永久方案。",
+          "example": "Support will investigate; in the meantime, use the spare computer."
+        },
+        {
+          "term": "loose ends",
+          "part": "expression",
+          "meaning": "unfinished details that still need attention — 尚未处理完的细节；常说 tie up loose ends，不是零散物件。",
+          "example": "We still have a few loose ends to deal with before closing the issue."
+        },
+        {
+          "term": "follow through on",
+          "part": "expression",
+          "meaning": "continue an action until the agreed work is completed — 把已承诺或已启动的事落实到底；比 follow up on（进一步跟进）更强调完成。",
+          "example": "The technician will follow through on the investigation."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Handing Over a Workaround Without Calling It a Fix｜空白分词：111 / 111 / 112；共334词",
+      "paragraphs": [
+        "At the end of the afternoon shift, Ben told Aisha that the shared printer was back up and running. Earlier, it had been acting up, leaving the team unable to print dispatch labels. Ben had found a way to work around the problem by sending jobs from a different computer. For the time being, that kept orders moving, but it did not explain why the usual computer could no longer connect. Aisha was about to mark the issue as resolved when she noticed the distinction. 'Are we saying the printer is usable again, or that the underlying fault has been fixed?' she asked. Ben agreed that only the first was true.",
+        "What Ben had restored was the ability to print, not a reliable connection from every computer. He had narrowed the problem down to the usual workstation, although he could not yet rule out a settings issue. Rather than describe an uncertain diagnosis as a fact, Aisha asked him to pass on exactly what he had tried and what had happened. They recorded which computer worked, where the failed jobs remained, and whom to contact if the problem cropped up again. Aisha would keep an eye on the queue during her shift. In the meantime, the support technician would investigate the connection; monitoring the queue was not a substitute for that investigation.",
+        "Before leaving, Ben added the remaining loose ends to the handover note: the cause was unconfirmed, the failed jobs still needed checking, and the usual workstation had not passed a fresh printing test. The technician agreed to follow through on the investigation and send an update by ten the next morning, even if no permanent fix was ready. Aisha read the note back and confirmed that she understood the temporary arrangement. Nobody had to pretend the workaround was useless just because it was incomplete. Equally, keeping work moving did not justify closing the issue. The handover succeeded because it separated the current service, the limits of the evidence and the next action."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "What + subject + verb + be + focused information（wh-cleft / 伪分裂句）",
+          "explanation": "用 what 从句把已知事项作为话题，再把真正重点放在 be 后。正文将“恢复的东西”限定为打印能力，而不是所有电脑的可靠连接。What 在这里相当于 the thing that，不是疑问词。常见错误：What had Ben restored was …（错误使用疑问语序）；应为 What Ben had restored was …。主句 was 与当时的交班情境一致，had restored 表示恢复发生在此前。",
+          "example": "What Ben had restored was the ability to print, not a reliable connection from every computer."
+        },
+        {
+          "pattern": "Pragmatic precision｜功能恢复 ≠ 原因确定 ≠ 彻底修复",
+          "explanation": "back up and running 只说明现在能运行；cannot rule out 保留可能性，不确认诊断。keep an eye on 是监看，follow through on the investigation 是把调查落实。更新承诺也不同于修复承诺：by ten 限定发出更新的时间，不保证十点前修好。",
+          "example": "I will send an update by ten, even if the cause is still unconfirmed."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与表达1–6，按“故障→临时办法→恢复了什么→尚未确认什么”复述；用 back up and running 和 cannot rule out 各说一句。第2天：背第2、3段与表达7–12，按“交接证据→监看安排→调查责任→更新时间”复述；用 What … was …, not … 纠正一次误解，再做一分钟交班对话。",
+          "example": "What we need is a clear handover, not a premature claim that everything is fixed."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why would marking the issue as resolved have been misleading? 2. Did Ben establish the root cause? Explain. 3. How did Aisha’s responsibility differ from the technician’s? 4. What exactly was promised for ten the next morning?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) The printer is acting ___. (b) We cannot rule ___ a settings issue. (c) Please pass the results ___ to Aisha. (d) The technician will follow ___ on the investigation. Explain why “for the time being” does not mean “permanently”."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Use a what-cleft to emphasise the contrast: Ben had restored the ability to print, not a reliable connection. Correct the word order: What did Aisha need was an accurate handover."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write a 40–60-word shift handover. State what works, name a remaining uncertainty, separate monitoring from investigation, and promise an update without promising a repair deadline."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. Only a workaround was working; the usual connection had not been restored. 2. No. He had narrowed the location down but could not rule out a settings issue. 3. Aisha would monitor the queue; the technician would investigate the connection. 4. An update, even if no permanent fix was ready. 中文：缩小范围不是查明原因；更新时间不是修复期限。",
+        "词语：(a) up; (b) out; (c) on; (d) through. For the time being means temporarily, pending a change; it does not promise a lasting arrangement. 中文：暂用方案仍需后续复查；follow through on 强调把承诺落实到底。",
+        "改写：What Ben had restored was the ability to print, not a reliable connection. 改错：What Aisha needed was an accurate handover. 中文：what 从句用陈述语序，不能保留疑问句的 did + 主语 + 原形。",
+        "The printer works from the spare computer for the time being, but the cause of the connection failure remains unconfirmed. Please keep an eye on the queue and report any repeated errors. Support will investigate the usual workstation. I will send an update by ten tomorrow, even if the permanent fix is not ready."
+      ]
+    }
+  ]
+}
