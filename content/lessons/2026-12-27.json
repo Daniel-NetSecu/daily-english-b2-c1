@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-27",
+  "theme": "工作英语：两项紧急请求冲突时协商优先顺序与取舍",
+  "title": "Agreeing on Priorities When Everything Is Urgent",
+  "subtitle": "两件事都很急：把隐含取舍说清楚",
+  "slug": "agreeing-on-priorities-when-everything-is-urgent",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "fit something in",
+          "part": "expression",
+          "meaning": "find time for something in an existing schedule — 挤出时间安排；fit it in，代词放中间；不表示日程原本空闲。",
+          "example": "I can fit in a short call, but not another full meeting."
+        },
+        {
+          "term": "take something on",
+          "part": "expression",
+          "meaning": "accept responsibility for a task or commitment — 接下任务；take it on；不要与 take over（接手已有职责）混淆。",
+          "example": "Before I take this on, which deadline can move?"
+        },
+        {
+          "term": "at stake",
+          "part": "expression",
+          "meaning": "at risk or potentially gained or lost — 利害所系；what is at stake 问的是后果，不只是截止时间。",
+          "example": "What is at stake if the quotation arrives late?"
+        },
+        {
+          "term": "tied up with",
+          "part": "expression",
+          "meaning": "busy with something and not freely available — 正忙于；口语及日常工作交流自然，不必然表示完全无法抽身。",
+          "example": "I am tied up with the quotation until noon."
+        },
+        {
+          "term": "take priority",
+          "part": "expression",
+          "meaning": "be treated as more important or dealt with first — 优先处理；可接 over；说明顺序，不代表其他事项不重要。",
+          "example": "The customer quotation should take priority over the slides."
+        },
+        {
+          "term": "side by side",
+          "part": "expression",
+          "meaning": "next to each other or in parallel — 并排、同时并行；此处指两项工作并行推进，不保证效率更高。",
+          "example": "Working on both documents side by side may slow us down."
+        },
+        {
+          "term": "eat into",
+          "part": "expression",
+          "meaning": "gradually use up part of a limited resource — 占用、消耗时间或资金；常带不利意味，比 use 更强调挤占。",
+          "example": "Extra meetings will eat into our checking time."
+        },
+        {
+          "term": "push something back",
+          "part": "expression",
+          "meaning": "move something to a later time — 推迟；push it back；与 bring forward（提前）相反，最好说明新时间。",
+          "example": "Could we push the rehearsal back to four?"
+        },
+        {
+          "term": "trade-off",
+          "part": "expression",
+          "meaning": "a compromise in which gaining one benefit means losing another — 取舍；可说 a trade-off between speed and accuracy，不是单纯的好处。",
+          "example": "There is a trade-off between adding detail and meeting the deadline."
+        },
+        {
+          "term": "put something on hold",
+          "part": "expression",
+          "meaning": "pause something until a later time or decision — 暂缓；put it on hold；不是 cancel，重要事项应说明恢复条件。",
+          "example": "We can put the slides on hold until after lunch."
+        },
+        {
+          "term": "on the same page",
+          "part": "expression",
+          "meaning": "sharing an understanding of a situation or plan — 理解一致；日常工作用语，不代表每个人都偏好该方案。",
+          "example": "Let us confirm the order so we are on the same page."
+        },
+        {
+          "term": "weigh something against something",
+          "part": "expression",
+          "meaning": "compare competing considerations before deciding — 权衡两方面；weigh the benefit against the cost；不是单纯称重量。",
+          "example": "We need to weigh the new request against our existing commitments."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Agreeing on Priorities When Everything Is Urgent｜空白分词：109 / 109 / 110；共328词",
+      "paragraphs": [
+        "By nine on Monday, Leila had two requests marked urgent: a customer quotation and an internal slide deck. Both managers wanted their work by noon, and each seemed to assume that she could fit it in. Rather than quietly take on both, Leila checked what was at stake. The customer needed prices before a purchasing meeting; the slides were for a rehearsal that could move. She was already tied up with the quotation, but she did not use that as a reason to dismiss the other request. Instead, she explained how much work remained and asked which task should take priority if there was not enough time for both.",
+        "One manager suggested that Leila work on the tasks side by side. She pointed out that switching between them would eat into the time available for checking the figures. 'Were I to finish the slides first, I would have to push back the quotation,' she explained. That was not a threat; it made the trade-off visible. She could put the slides on hold until after lunch or prepare a shorter version if someone else checked it. What she could not do was promise two fully checked documents by noon. The managers compared the consequences and agreed that the customer deadline should come first, rather than leaving Leila to guess.",
+        "Leila then sent a brief note to make sure everyone was on the same page. The quotation would be ready by noon; a shorter slide deck would follow by three, with Marco checking it before the rehearsal. She asked both managers to flag any change that would affect that order. If a new request came in, they would need to weigh it against the agreed work rather than simply add it to the list. The note did not suggest that the slides were unimportant. It showed that doing one thing first meant doing something else later, and that an agreed sequence was more useful than several competing claims of urgency."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Were + subject + to + verb, subject + would + verb｜倒装假设条件句",
+          "explanation": "省略 if，将 were 放到主语前：Were I to finish … = If I were to finish …。用于审慎讨论尚未决定的将来选择，书面或正式口语中较常见；不是过去事实，也不一定表示不可能。正文把选择与代价相连，而非宣布拒绝。常见错误：Were I would finish …；正确为 Were I to finish …。不要同时保留 If 与倒装。",
+          "example": "Were I to finish the slides first, I would have to push back the quotation."
+        },
+        {
+          "pattern": "Pragmatic precision｜优先级不是重要性的永久排名",
+          "explanation": "说 I cannot do both by noon 比说 That is not my problem 更聚焦可核实的容量限制。take priority 确认处理顺序；put on hold 不取消任务。提出短版、检查人及具体时间，才把抽象“都很急”变成可执行安排。情境为虚构办公室示例。",
+          "example": "I can complete the quotation by noon; if the slides must come first, we need to agree a later time for the quotation."
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与表达1–6，按“两项请求→实际后果→现有工作→询问顺序”复述；用 at stake 与 take priority 各问一句。第2天：背第2、3段与表达7–12，按“切换成本→提出取舍→确认顺序→书面留痕”复述；用 Were I to …, I would … 说明两种选择的后果，再演练一分钟优先级协商。",
+          "example": "Were I to take this on today, I would need to put another task on hold."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did Leila ask what was at stake rather than rely on the word urgent? 2. Why might working side by side make matters worse? 3. Did putting the slides second mean they were unimportant? 4. What should happen if a new urgent request arrives?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) I am tied ___ with the quotation. (b) Meetings eat ___ checking time. (c) Put the slides ___ hold. (d) Weigh the request ___ existing commitments. Explain the difference between push back and bring forward."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite without if: If I were to take on another task, I would miss the deadline. Correct: Were I would prepare the slides first, I would delay the quotation."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write a 40–60-word message about two competing requests. State your capacity, explain one consequence, ask for an explicit priority decision, and offer a realistic alternative without promising both original deadlines."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. Urgent did not reveal the consequences or flexibility of each deadline. 2. Switching would reduce the time available to check figures. 3. No; the order reflected consequences and capacity, not a claim that the slides lacked value. 4. Compare it with the agreed work and reconsider priorities explicitly. 中文：紧急标签不能代替后果判断；新任务不能自动叠加。",
+        "词语：(a) up; (b) into; (c) on; (d) against. Push back means move later; bring forward means move earlier. 中文：推迟与提前方向相反，实际沟通最好附上新时间。",
+        "改写：Were I to take on another task, I would miss the deadline. 改错：Were I to prepare the slides first, I would delay the quotation. 中文：条件从句用 were + 主语 + to do，would 留在主句。",
+        "I can finish the quotation by noon, but completing the full slide deck first would push that deadline back. Could you confirm which should take priority? If the quotation comes first, I can provide a shorter deck by three, provided Marco is available to check it. Please confirm whether that arrangement works."
+      ]
+    }
+  ]
+}
