@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-30",
+  "theme": "生活英语：途中更改出租车目的地并确认费用影响",
+  "title": "Changing a Taxi Destination Without Misreading the Fare",
+  "subtitle": "途中改目的地：问清加价、总额与下车位置",
+  "slug": "changing-a-taxi-destination-without-misreading-the-fare",
+  "level": "C1–C2",
+  "duration": "约 10 分钟",
+  "sections": [
+    {
+      "type": "vocabulary",
+      "label": "Vocabulary",
+      "title": "日常高频表达与语用辨析",
+      "items": [
+        {
+          "term": "change of plan",
+          "part": "expression",
+          "meaning": "a decision to do something differently — 计划有变；a change of plan 不一定表示紧急情况，先说明再提出请求。",
+          "example": "There has been a change of plan: could we go to the station instead?"
+        },
+        {
+          "term": "head to",
+          "part": "expression",
+          "meaning": "go towards a place — 前往；日常口语自然，head to the station，不是 head at。",
+          "example": "Could we head to the north entrance?"
+        },
+        {
+          "term": "out of the way",
+          "part": "expression",
+          "meaning": "away from the direct or usual route — 不顺路、绕路；也可指偏僻，此处强调路线偏离。",
+          "example": "Is the station much out of the way?"
+        },
+        {
+          "term": "roughly speaking",
+          "part": "expression",
+          "meaning": "approximately, without claiming exact precision — 大致来说；标记估算而非承诺，不能替代具体估算范围。",
+          "example": "Roughly speaking, how much more would that cost?"
+        },
+        {
+          "term": "on top of",
+          "part": "expression",
+          "meaning": "in addition to an existing amount — 在原有金额之外另加；此处不是空间位置上的“上面”。",
+          "example": "Is that ten dollars on top of the original fare?"
+        },
+        {
+          "term": "come to",
+          "part": "expression",
+          "meaning": "add up to a particular total — 合计为；the fare comes to 表示总额，不是额外增加额。",
+          "example": "What would the whole journey come to?"
+        },
+        {
+          "term": "allow for",
+          "part": "expression",
+          "meaning": "include something when estimating or planning — 估算时考虑到、留出余量；不等于 allow someone to do（允许）。",
+          "example": "Does that estimate allow for traffic?"
+        },
+        {
+          "term": "as long as",
+          "part": "expression",
+          "meaning": "provided that a particular condition is met — 只要；此处表示条件而非持续时间，条件从句通常不用 will。",
+          "example": "That works for me as long as you tell me before taking a toll road."
+        },
+        {
+          "term": "go ahead",
+          "part": "expression",
+          "meaning": "proceed with an action — 继续、开始做；在条件说清后使用，否则容易被理解为无条件同意。",
+          "example": "Please go ahead with the new route."
+        },
+        {
+          "term": "drop someone off",
+          "part": "expression",
+          "meaning": "take someone somewhere and leave them there — 送某人下车；代词放中间：drop me off；不等于陪同进入。",
+          "example": "Could you drop me off by the main entrance?"
+        },
+        {
+          "term": "pull over",
+          "part": "expression",
+          "meaning": "move a vehicle to the side of the road and stop — 靠边停车；要有安全合法的位置，不等于立即原地停车。",
+          "example": "Could you pull over somewhere safe?"
+        },
+        {
+          "term": "make up for",
+          "part": "expression",
+          "meaning": "compensate for a loss or disadvantage — 弥补；make up for lost time 弥补耽误，不是 make up（编造）。",
+          "example": "There is no need to speed up to make up for lost time."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "label": "Reading",
+      "title": "英语短文",
+      "heading": "Changing a Taxi Destination Without Misreading the Fare｜空白分词：106 / 109 / 109；共324词",
+      "paragraphs": [
+        "Halfway to a friend's flat, Nina received a message saying that they should meet at the station instead. She told the taxi driver there had been a change of plan and asked whether they could head to the station. Before agreeing, she checked whether it was far out of the way. The driver said it would add about ten dollars. Nina did not assume that this was the new total. 'Roughly speaking, is that ten dollars on top of the original estimate?' she asked. She was not challenging his honesty; she was checking what the number referred to before accepting a change that would cost more.",
+        "The driver explained that the whole journey would probably come to thirty dollars, although traffic could affect the final fare. Nina asked whether that estimate allowed for the usual congestion near the station and whether there would be a toll. 'As long as you let me know before taking a toll road, I am happy to go ahead,' she said. Had she simply replied 'fine', the driver might reasonably have understood that she accepted the suggested route without further discussion. Her condition did not turn an estimate into a fixed price. It identified one decision she wanted to be consulted about while leaving room for ordinary uncertainty over traffic.",
+        "As they approached the station, Nina asked to be dropped off at the north entrance, where her friend was waiting. The driver explained that stopping directly outside it was not permitted, but that he could pull over at a nearby passenger area. Nina agreed and messaged her friend with the revised meeting point. She also said there was no need to make up for lost time by driving faster. When they arrived, she checked the final amount rather than treating the earlier estimate as a promise. Changing the destination had involved three separate questions: where to go, how the fare might change, and where it was safe to stop."
+      ]
+    },
+    {
+      "type": "grammar",
+      "label": "Grammar",
+      "title": "语法、语用与两天背诵",
+      "items": [
+        {
+          "pattern": "Had + subject + past participle, subject + might/would/could have + past participle｜过去反事实条件倒装",
+          "explanation": "Had she replied … = If she had replied …。省略 if，把 had 提到主语前；设想一个实际未发生的过去选择及其可能后果。might have 表示可能结果，比 would have 更保留不确定性。常见错误：Had she would reply …；正确为 Had she replied …。不要同时使用 If 与倒装。",
+          "example": "Had she simply replied 'fine', the driver might reasonably have understood that she accepted the suggested route without further discussion."
+        },
+        {
+          "pattern": "Pragmatic precision｜额外费用、总额、估算与固定价格",
+          "explanation": "ten dollars on top of 指另加十元；come to thirty dollars 指总额三十元。probably 与 estimate 保留不确定性。As long as 引出的条件只要求走收费路前告知，并未设定最高价格或保证准时到达。本文是虚构出行情境，不代表某地出租车或平台的计费规则。",
+          "example": "Is that the total or an additional charge, and is it an estimate or a fixed price?"
+        },
+        {
+          "pattern": "Two-day memorization plan｜两天背诵建议",
+          "explanation": "第1天：背第1段与表达1–6，按“计划有变→请求改道→是否绕路→额外还是总额”复述；分别用 on top of 与 come to 问价格。第2天：背第2、3段与表达7–12，按“估算包含什么→提出条件→确认下车点→安全停车→核对金额”复述；用 Had I …, I might have … 回顾一次误会，再演练一分钟改目的地对话。",
+          "example": "Had I not checked the total, I might have misunderstood the extra charge."
+        }
+      ]
+    },
+    {
+      "type": "practice",
+      "label": "Practice",
+      "title": "快速练习",
+      "items": [
+        {
+          "kind": "理解与推断",
+          "question": "1. Why did Nina clarify what ten dollars meant? 2. What did her condition about toll roads require, and what did it not guarantee? 3. Why is might have more suitable than definitely would have in the counterfactual sentence? 4. Why did Nina accept a different drop-off point?"
+        },
+        {
+          "kind": "词语与语气",
+          "question": "Fill in: (a) Is that ten dollars on ___ of the estimate? (b) What would the total come ___? (c) Does it allow ___ traffic? (d) Could you drop me ___ near the entrance? Explain the difference between an estimate and a fixed price."
+        },
+        {
+          "kind": "句式改写",
+          "question": "Rewrite without if: If she had not checked the fare, she might have misunderstood the extra charge. Correct: Had she would accept the route, she might have paid a toll."
+        },
+        {
+          "kind": "实际表达",
+          "question": "Write a 40–60-word request to change a taxi destination. Clarify whether a quoted increase is extra or total, ask about tolls, set one condition, and request a safe drop-off point without demanding faster driving."
+        }
+      ]
+    },
+    {
+      "type": "answers",
+      "label": "Answers",
+      "title": "参考答案",
+      "summary": "展开参考答案",
+      "items": [
+        "理解：1. It could refer to an additional amount rather than the new total. 2. She required notice before a toll road was taken; she did not obtain a fixed fare or guaranteed arrival time. 3. The driver’s interpretation was possible, not certain. 4. Stopping directly outside the entrance was not permitted. 中文：核对数字的指向，也要区分沟通条件与价格保证。",
+        "词语：(a) top; (b) to; (c) for; (d) off. An estimate is an approximate prediction; a fixed price is an agreed amount rather than a prediction. 中文：估算可能变化；固定价格仍须明确涵盖的服务与条件。",
+        "改写：Had she not checked the fare, she might have misunderstood the extra charge. 改错：Had she accepted the route, she might have paid a toll. 中文：had 后接过去分词；might have paid 表示假设的过去可能结果。",
+        "Could we head to the station instead? Is the extra ten dollars on top of the original estimate, and would there be any tolls? I am happy to go ahead as long as you check with me before taking a toll road. Please drop me off somewhere safe near the north entrance."
+      ]
+    }
+  ]
+}
